@@ -1,0 +1,41 @@
+name: DocLayer
+options:
+  bundleIdPrefix: com.productivitydiva
+  deploymentTarget:
+    iOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    DEVELOPMENT_TEAM: ""
+    CODE_SIGN_STYLE: Automatic
+    IPHONEOS_DEPLOYMENT_TARGET: "26.0"
+    TARGETED_DEVICE_FAMILY: "1"
+targets:
+  DocLayer:
+    type: application
+    platform: iOS
+    scheme: {}
+    sources:
+      - path: DocLayer
+        excludes:
+          - "Resources/Info.plist"
+          - "Resources/DocLayer.entitlements"
+    resources: []
+    settings:
+      base:
+        INFOPLIST_FILE: DocLayer/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: DocLayer/Resources/DocLayer.entitlements
+        PRODUCT_BUNDLE_IDENTIFIER: com.productivitydiva.doclayer
+        PRODUCT_NAME: DocLayer
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ENABLE_PREVIEWS: "YES"
+        SWIFT_STRICT_CONCURRENCY: complete
+        GENERATE_INFOPLIST_FILE: "NO"
+        SDKROOT: iphoneos
+        SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+        SUPPORTS_MACCATALYST: "NO"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: "NO"
+        SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD: "NO"
+        VALID_ARCHS: "arm64 x86_64"
